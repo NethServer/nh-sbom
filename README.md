@@ -26,9 +26,6 @@ The SBOM must be generated in three formats:
      - As an attachment in CyCloneDX and SARIF format in the repository release.  
      - To the repository dependency graph.  
 
-2. A scraper has been implemented as a GitHub Action to read EOL information from an SBOM.  
-   For each EOL distribution, a new security advisory is created in this repository.
-
 ### Objective 2: Rationalization of dependencies
 
 Use Renovate for dependency management, while Dependabot only for alerts (without automatic pull requests).
