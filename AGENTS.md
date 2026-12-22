@@ -14,9 +14,8 @@ The GitHub repository is still `NethServer/nh-sbom`; it will be renamed
 | CVE list: `scripts/cve-report.py`, `data/cves.json`, `ui/`, its workflow | **Planned, not built** |
 
 Read `docs/superpowers/specs/2026-12-22-cve-report-design.md` before any work
-on the CVE list. Do not start building it until the user says that the design
-and the mockup are approved. When you add a planned part, update this file in
-the same pull request.
+on the CVE list. The design and the mockup are approved. When you add a planned
+part, update this file in the same pull request.
 
 ## Safety rules
 
