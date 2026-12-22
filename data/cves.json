@@ -1,0 +1,930 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-22T15:27:23Z",
+  "entries": [
+    {
+      "id": "GHSA-6994-h876-prfc",
+      "cve_ids": [],
+      "title": "api-server skips authorization on GET requests, task outputs readable by any authenticated account",
+      "severity": "medium",
+      "cvss_score": 6.5,
+      "date": "2026-12-18",
+      "products": [
+        {
+          "name": "NethServer 8",
+          "applies_to": "",
+          "component": "NethServer/ns8-core",
+          "status": "fixed",
+          "affected_versions": "<= 3.26.1",
+          "fixed_versions": ">= 3.26.2",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/ns8-core/security/advisories/GHSA-6994-h876-prfc"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-7gvg-4xc7-4rg8",
+      "cve_ids": [],
+      "title": "NethVoice: the Asterisk control interface accepts a built-in user with a publicly known password",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "date": "2026-12-09",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "< 1.8.6",
+          "fixed_versions": "1.8.6",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-7gvg-4xc7-4rg8"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-85gw-p5p2-qwcr",
+      "cve_ids": [],
+      "title": "NethVoice Reports: a normal reports user can read other users' calls and delete the report settings, and keeps access after removal",
+      "severity": "high",
+      "cvss_score": 7.1,
+      "date": "2026-12-09",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "< 1.8.6",
+          "fixed_versions": "1.8.6",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-85gw-p5p2-qwcr"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pjj9-chv4-35m3",
+      "cve_ids": [],
+      "title": "NethVoice: error page shows all secrets of the FreePBX container to unauthenticated users",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "date": "2026-12-09",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "< 1.8.4",
+          "fixed_versions": "1.8.4",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-pjj9-chv4-35m3"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pjp3-w783-gw7h",
+      "cve_ids": [],
+      "title": "NethVoice Reports: any reports user can run their own database commands through report filters",
+      "severity": "high",
+      "cvss_score": 8.7,
+      "date": "2026-12-09",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "< 1.8.6",
+          "fixed_versions": "1.8.6",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-pjp3-w783-gw7h"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-f9hr-2wm9-434f",
+      "cve_ids": [],
+      "title": "Mail: any LDAP user can log in to other users' mailboxes when no master users are set",
+      "severity": "high",
+      "cvss_score": 8.1,
+      "date": "2026-11-30",
+      "products": [
+        {
+          "name": "NethServer 8",
+          "applies_to": "",
+          "component": "ns8-mail",
+          "status": "fixed",
+          "affected_versions": ">= 1.0.0, <= 1.9.2",
+          "fixed_versions": "1.9.3",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/ns8-mail/security/advisories/GHSA-f9hr-2wm9-434f"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mqg5-xwg4-84gj",
+      "cve_ids": [],
+      "title": "Unauthenticated access to cluster logs through the NS8 API server WebSocket",
+      "severity": "high",
+      "cvss_score": 8.2,
+      "date": "2026-11-30",
+      "products": [
+        {
+          "name": "NethServer 8",
+          "applies_to": "",
+          "component": "ns8-core",
+          "status": "fixed",
+          "affected_versions": "< 3.25.1",
+          "fixed_versions": "3.25.1",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/ns8-core/security/advisories/GHSA-mqg5-xwg4-84gj"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w9v8-844x-gg8w",
+      "cve_ids": [],
+      "title": "Controller returns any firewall VPN private key to any holder of the shared registration token",
+      "severity": "medium",
+      "cvss_score": 6.2,
+      "date": "2026-11-12",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "ns8-nethsecurity-controller",
+          "status": "fixed",
+          "affected_versions": "<= 2.2.8",
+          "fixed_versions": "2.3.1",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity/security/advisories/GHSA-w9v8-844x-gg8w"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jqwx-f2rm-qm3p",
+      "cve_ids": [],
+      "title": "NethVoice Hotel FIAS integration allows command injection through PMS guest fields",
+      "severity": "high",
+      "cvss_score": 8.1,
+      "date": "2026-10-28",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "nethesis/ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": ">= 1.3.4, < 1.7.9",
+          "fixed_versions": "1.7.9",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-jqwx-f2rm-qm3p"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-vx4v-v6v3-p5m3",
+      "cve_ids": [],
+      "title": "Bundled FreePBX modules allow authenticated remote code execution",
+      "severity": "high",
+      "cvss_score": null,
+      "date": "2026-10-28",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": ">= 0.0.1-alpha.1",
+          "fixed_versions": "1.7.10",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-vx4v-v6v3-p5m3"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2933-3348-6wj7",
+      "cve_ids": [],
+      "title": "Reflected XSS in FreePBX NethHotel and Queue Options admin flows",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "date": "2026-10-08",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": ">= 0.0.1-rc.2.1.1, < 1.7.4",
+          "fixed_versions": "1.7.4",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-2933-3348-6wj7"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2hpc-8v5h-5wvg",
+      "cve_ids": [],
+      "title": "Path Traversal / Local File Read in FreePBX visualplan module",
+      "severity": "medium",
+      "cvss_score": 6.5,
+      "date": "2026-10-08",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "< 1.7.3",
+          "fixed_versions": "1.7.4",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-2hpc-8v5h-5wvg"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-45pg-vg48-ghrw",
+      "cve_ids": [],
+      "title": "Unauthenticated request-body memory exhaustion in the NethSecurity Controller API",
+      "severity": "high",
+      "cvss_score": 7.5,
+      "date": "2026-10-08",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "nethsecurity-controller",
+          "status": "fixed",
+          "affected_versions": "<= 2.2.6",
+          "fixed_versions": "2.2.7",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity-controller/security/advisories/GHSA-45pg-vg48-ghrw"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6v7f-pj2h-6687",
+      "cve_ids": [],
+      "title": "SQL Injection in FreePBX visualplan and nethhotel modules",
+      "severity": "high",
+      "cvss_score": 8.3,
+      "date": "2026-10-08",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "< 1.7.3",
+          "fixed_versions": "1.7.4",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-6v7f-pj2h-6687"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-xqfx-74r7-x775",
+      "cve_ids": [],
+      "title": "Unauthenticated request-body memory exhaustion in NethVoice CTI middleware and Reports API",
+      "severity": "high",
+      "cvss_score": 7.5,
+      "date": "2026-10-08",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "<= 1.7.3",
+          "fixed_versions": "1.7.4",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-xqfx-74r7-x775"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3v6g-pgp9-cmm7",
+      "cve_ids": [],
+      "title": "Unauthenticated OTP request body memory exhaustion",
+      "severity": "medium",
+      "cvss_score": 5.3,
+      "date": "2026-09-30",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "ns-ui",
+          "status": "fixed",
+          "affected_versions": "<= 2.20.1-r5",
+          "fixed_versions": "2.20.1-r6",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity/security/advisories/GHSA-3v6g-pgp9-cmm7"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4vpr-3hh7-mj6c",
+      "cve_ids": [],
+      "title": "Authenticated command injection in NethSecurity High Availability API",
+      "severity": "medium",
+      "cvss_score": 4.7,
+      "date": "2026-09-30",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "ns-api",
+          "status": "fixed",
+          "affected_versions": "<= 3.7.1-r1",
+          "fixed_versions": ">= 3.7.2-r1",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity/security/advisories/GHSA-4vpr-3hh7-mj6c"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-f82m-pxh6-q97w",
+      "cve_ids": [],
+      "title": "Log Forgery via nginx Access Log Fields Causes banIP False Blocking in NethSecurity",
+      "severity": "medium",
+      "cvss_score": 6.5,
+      "date": "2026-09-30",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "ns-threat_shield",
+          "status": "fixed",
+          "affected_versions": "<= 0.0.9-r1",
+          "fixed_versions": "1.0.1-r1",
+          "reason": ""
+        },
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "rsyslog",
+          "status": "fixed",
+          "affected_versions": "<= 8.2506.0-r2",
+          "fixed_versions": "8.2506.0-r3",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity/security/advisories/GHSA-f82m-pxh6-q97w"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-fc38-r8vj-q8q9",
+      "cve_ids": [],
+      "title": "Log Forgery via Unauthenticated Remote Syslog Ingestion in NethSecurity",
+      "severity": "high",
+      "cvss_score": 8.1,
+      "date": "2026-09-30",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "rsyslog",
+          "status": "fixed",
+          "affected_versions": "<= 8.2506.0-r2",
+          "fixed_versions": "8.2506.0-r3",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity/security/advisories/GHSA-fc38-r8vj-q8q9"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-m3mx-c58x-mfq8",
+      "cve_ids": [],
+      "title": "Log Forgery via X-Forwarded-For in nethsecurity-api Authentication Logger",
+      "severity": "high",
+      "cvss_score": 7.5,
+      "date": "2026-09-30",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "ns-ui",
+          "status": "fixed",
+          "affected_versions": "<= 2.23.0-r1",
+          "fixed_versions": ">= 2.23.0-r2",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity/security/advisories/GHSA-m3mx-c58x-mfq8"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w55m-jg9h-j4g2",
+      "cve_ids": [],
+      "title": "Log Forgery via Username Field in nethsecurity-api Authentication Logger",
+      "severity": "high",
+      "cvss_score": 7.5,
+      "date": "2026-09-30",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "ns-api-server",
+          "status": "fixed",
+          "affected_versions": "<= 1.5.1-r2",
+          "fixed_versions": "1.5.1-r3",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity/security/advisories/GHSA-w55m-jg9h-j4g2"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wxg2-w7m3-jvw3",
+      "cve_ids": [],
+      "title": "Tancredi tokenless provisioning exposes the steady-state token",
+      "severity": "medium",
+      "cvss_score": 5.9,
+      "date": "2026-09-04",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "tancredi",
+          "status": "fixed",
+          "affected_versions": ">= 1.3.3",
+          "fixed_versions": "1.10.1",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/tancredi/security/advisories/GHSA-wxg2-w7m3-jvw3"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-78331",
+      "cve_ids": [
+        "CVE-2026-78331"
+      ],
+      "title": "Stored XSS in Calendar component of WebTop Groupware",
+      "severity": "high",
+      "cvss_score": 8.6,
+      "date": "2026-08-24",
+      "products": [
+        {
+          "name": "WebTop",
+          "applies_to": "",
+          "component": "webtop",
+          "status": "fixed",
+          "affected_versions": "<= 1.5.6",
+          "fixed_versions": "1.5.7",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/ns8-webtop/security/advisories/GHSA-cqcv-5f3w-wpmr"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-78332",
+      "cve_ids": [
+        "CVE-2026-78332"
+      ],
+      "title": "Stored XSS in Contacts component of WebTop Groupware",
+      "severity": "high",
+      "cvss_score": 8.6,
+      "date": "2026-08-24",
+      "products": [
+        {
+          "name": "WebTop",
+          "applies_to": "",
+          "component": "webtop",
+          "status": "fixed",
+          "affected_versions": "<= 1.5.6",
+          "fixed_versions": "1.5.7",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/ns8-webtop/security/advisories/GHSA-7vf9-f3rc-vg3x"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-7g33-778j-86fr",
+      "cve_ids": [],
+      "title": "Unauthenticated request-body memory exhaustion in the NS8 cluster API server",
+      "severity": "high",
+      "cvss_score": 7.5,
+      "date": "2026-08-24",
+      "products": [
+        {
+          "name": "NethServer 8",
+          "applies_to": "",
+          "component": "ns8-core",
+          "status": "fixed",
+          "affected_versions": "<= 3.20.0",
+          "fixed_versions": "3.20.1",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/ns8-core/security/advisories/GHSA-7g33-778j-86fr"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9426-9gw6-2mw4",
+      "cve_ids": [],
+      "title": "Path traversal lets any authenticated caller run arbitrary programs via api-moduled",
+      "severity": "low",
+      "cvss_score": null,
+      "date": "2026-08-24",
+      "products": [
+        {
+          "name": "NethServer 8",
+          "applies_to": "",
+          "component": "ns8-core",
+          "status": "fixed",
+          "affected_versions": "<= 3.20.0",
+          "fixed_versions": "3.20.1",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/ns8-core/security/advisories/GHSA-9426-9gw6-2mw4"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g7qv-q26f-prqw",
+      "cve_ids": [],
+      "title": "SQL injection via audit log limit parameter in NS8 cluster API server",
+      "severity": "medium",
+      "cvss_score": 6.5,
+      "date": "2026-08-24",
+      "products": [
+        {
+          "name": "NethServer 8",
+          "applies_to": "",
+          "component": "ns8-core",
+          "status": "fixed",
+          "affected_versions": "<= 3.20.0",
+          "fixed_versions": "3.20.1",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/ns8-core/security/advisories/GHSA-g7qv-q26f-prqw"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g424-m8xr-q5f3",
+      "cve_ids": [],
+      "title": "Path traversal in voicemail custom-greeting upload (tempFilename)",
+      "severity": "medium",
+      "cvss_score": 4.3,
+      "date": "2026-07-14",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "nethvoice",
+          "status": "fixed",
+          "affected_versions": "<= 1.6.11",
+          "fixed_versions": "1.6.13",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/nethcti-server/security/advisories/GHSA-g424-m8xr-q5f3"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2f45-x6pq-f8jw",
+      "cve_ids": [],
+      "title": "CVE-2024-38476 exposure in Apache-based containers",
+      "severity": "high",
+      "cvss_score": 8.3,
+      "date": "2026-05-27",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "<=1.6.6",
+          "fixed_versions": "1.6.7",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/nethesis/ns8-nethvoice/security/advisories/GHSA-2f45-x6pq-f8jw"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8pm3-wf3c-g8gm",
+      "cve_ids": [],
+      "title": "NethSecurity controller: connected firewall can access cluster services",
+      "severity": "high",
+      "cvss_score": 8.7,
+      "date": "2026-04-14",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "nethsecurity-controller",
+          "status": "fixed",
+          "affected_versions": "<= 2.1.5",
+          "fixed_versions": "2.1.6",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/dev/security/advisories/GHSA-8pm3-wf3c-g8gm"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-ggvj-6678-2774",
+      "cve_ids": [],
+      "title": "Metrics: Grafana accessible with default credentials on localhost",
+      "severity": "medium",
+      "cvss_score": 5.9,
+      "date": "2026-04-14",
+      "products": [
+        {
+          "name": "NethServer 8",
+          "applies_to": "",
+          "component": "ns8-metrics",
+          "status": "fixed",
+          "affected_versions": "< 1.2.3",
+          "fixed_versions": ">= 1.2.4",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/dev/security/advisories/GHSA-ggvj-6678-2774"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-j778-wp43-cf8p",
+      "cve_ids": [],
+      "title": "Temporary support password visible inside logs",
+      "severity": "high",
+      "cvss_score": 7.3,
+      "date": "2026-04-14",
+      "products": [
+        {
+          "name": "NethServer 8",
+          "applies_to": "",
+          "component": "ns8-core",
+          "status": "fixed",
+          "affected_versions": "<= 3.17.1",
+          "fixed_versions": "3.17.2",
+          "reason": ""
+        },
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "ns8-nethsecurity-controller",
+          "status": "fixed",
+          "affected_versions": "<= 2.1.5",
+          "fixed_versions": "2.1.6",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/dev/security/advisories/GHSA-j778-wp43-cf8p"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pg32-ccp4-72f7",
+      "cve_ids": [],
+      "title": "Sensitive Data Exposure in Tancredi's Tokenless Configuration",
+      "severity": "medium",
+      "cvss_score": 5.3,
+      "date": "2026-03-30",
+      "products": [
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "tancredi",
+          "status": "fixed",
+          "affected_versions": "<= 1.3.2",
+          "fixed_versions": "1.3.3",
+          "reason": ""
+        },
+        {
+          "name": "NethVoice",
+          "applies_to": "",
+          "component": "ns8-nethvoice",
+          "status": "fixed",
+          "affected_versions": "<= 1.2.1",
+          "fixed_versions": "1.2.2",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/dev/security/advisories/GHSA-pg32-ccp4-72f7"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-74xv-ww67-jjpx",
+      "cve_ids": [],
+      "title": "NethSecurity Log XSS",
+      "severity": "critical",
+      "cvss_score": 9.6,
+      "date": "2024-06-20",
+      "products": [
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "nethsecurity-ui",
+          "status": "fixed",
+          "affected_versions": "<= 1.0.0",
+          "fixed_versions": "1.0.1",
+          "reason": ""
+        },
+        {
+          "name": "NethSecurity",
+          "applies_to": "",
+          "component": "ns8-nethsecurity-controller",
+          "status": "fixed",
+          "affected_versions": "<= 0.0.18",
+          "fixed_versions": "0.0.19",
+          "reason": ""
+        }
+      ],
+      "action": "",
+      "links": [
+        {
+          "type": "advisory",
+          "url": "https://github.com/NethServer/nethsecurity/security/advisories/GHSA-74xv-ww67-jjpx"
+        }
+      ]
+    }
+  ]
+}
