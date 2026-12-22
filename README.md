@@ -61,6 +61,20 @@ Install a Dependency Track server and configure it to:
 - automatically import SBOMs from GitHub releases (see [sbom-uploader](scripts/sbom-uploader.py))
 - give access to the Nethesis team for consulting SBOMs and vulnerabilities
 
+## CVE list and security site
+
+Every night [cve-report](scripts/cve-report.py) collects the published security advisories of our public
+repositories and the issues labelled `upstream-cve` into [cves.json](data/cves.json).
+The site in [ui](ui) shows this list, the product [security sheets](sheets) and how to report a vulnerability.
+
+To see the site on your machine, with Node.js 22.13 or later:
+
+```bash
+cd ui
+npm ci --ignore-scripts
+npm run dev
+```
+
 ## Target repositories
 
 See [sbom-repositories.json](scripts/sbom-repositories.json) for the list of repositories

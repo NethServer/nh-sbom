@@ -8,14 +8,16 @@ The GitHub repository is still `NethServer/nh-sbom`; it will be renamed
 
 | Part | State |
 |---|---|
-| `scripts/`, `.github/workflows/`: SBOM upload and end-of-life check | Exists |
+| SBOM upload: `scripts/sbom-uploader.py`, its workflow | Exists |
 | `sheets/`: product security sheets | In progress, drafts |
 | `docs/superpowers/specs/`: designs | Exists |
-| CVE list: `scripts/cve-report.py`, `data/cves.json`, `ui/`, its workflow | **Planned, not built** |
+| CVE list: `scripts/cve-report.py`, `data/cves.json`, its workflow | Exists |
+| Security site: `ui/`, published by the workflow of the CVE list | Exists, not online yet |
+| Pull request checks: `.github/workflows/checks.yml` | Exists |
 
 Read `docs/superpowers/specs/2026-12-22-cve-report-design.md` before any work
-on the CVE list. The design and the mockup are approved. When you add a planned
-part, update this file in the same pull request.
+on the CVE list or the site. When you change what this file describes, update
+it in the same pull request.
 
 ## Safety rules
 
@@ -36,37 +38,63 @@ commits, branch names, issues and pull requests.
 If you find a breach of these rules already in the repository, report it to
 the user privately. Do not point it out in a commit or an issue.
 
-## Existing scripts
+## SBOM upload
 
-Python 3.12 or later (`eol-finder.py` does not parse on older versions) and
-`requests`. **There is no dry run**: do not run them against the real services
-unless the user asks. Run them from `scripts/`:
+Python 3 and `requests`. **There is no dry run**: do not run it against the real
+services unless the user asks. Run it from `scripts/`:
 
 ```bash
-# Look for end-of-life components in the SBOMs of the latest releases
-GITHUB_TOKEN=$(gh auth token) ./eol-finder.py sbom-repositories.json
-
 # Send the SBOMs of the latest releases to Dependency Track
 GITHUB_TOKEN=$(gh auth token) DEPENDENCY_TRACK_TOKEN=... ./sbom-uploader.py \
   --dependency-track-api-url "$DEPENDENCY_TRACK_URL" \
   --repos-file sbom-repositories.json --log-level INFO
 ```
 
-- `scripts/README.md` is out of date for `eol-finder.py`: the script takes the
-  repository list, not an SBOM file, and nothing else.
-- `eol-finder.py` is meant to open draft advisories in this repository, but
-  today it only logs: `error` starts as `False`, so
-  `error and create_draft_advisory(...)` never makes the call. Ask before
-  fixing it, because the next run could open many drafts.
 - `sbom-uploader.py` always needs `--dependency-track-api-url`, even if
   `--help` shows it as optional. It skips a repository when Dependency Track
   already has its latest release tag.
 - In `sbom-repositories.json`, each group name is also the name of a top-level
-  Dependency Track project: renaming a group creates a new project.
+  Dependency Track project: renaming a group creates a new project. The CVE list
+  uses the groups too, see `groups` in `cve-products.json`.
 - Other systems start the workflows by file name. Do not rename the workflow
   files without asking.
 - GitHub turns off scheduled workflows after 60 days without activity. Run
   `gh workflow list --all` before saying that a check runs every night.
+
+## CVE list
+
+```bash
+# From the root. Only reads from GitHub, and writes data/cves.json
+GITHUB_TOKEN=$(gh auth token) ./scripts/cve-report.py
+```
+
+- Read the warnings: they tell which labelled issues are skipped or incomplete.
+- Never edit `data/cves.json` by hand: the nightly job writes it again. To
+  change an entry, change the advisory or the issue on GitHub, if the user asks.
+- `scripts/cve-products.json` gives the product names. Add an advisory ID to it
+  only after the advisory is published: the ID alone reveals a draft.
+- The nightly job commits to `main`. It is the only exception to the rule below
+  on pushes.
+
+## Security site
+
+Vue 3, TypeScript, Tailwind CSS 4 and `@nethesis/vue-components`, in `ui/`.
+Node.js 22.13 or later.
+
+```bash
+cd ui
+npm ci --ignore-scripts
+npm run dev
+```
+
+- Every text goes in both `src/i18n/en/` and `src/i18n/it/translation.json`.
+- Addresses are relative and the routes are in the hash, because the site is
+  published under a sub-path. Keep them so.
+- Sheets are read from `sheets/` at build time. Only the file names listed in
+  `src/lib/documents.ts` are published; `TEMPLATE.md` must never be.
+- `ToolbarMenu.vue` and `LanguageSwitcher.vue` replace library menus that do not
+  work with the keyboard. Test with the keyboard before going back to them.
+- Actions in the workflows are pinned to a commit, with the version in a comment.
 
 ## Security sheets
 
@@ -101,17 +129,23 @@ English in `sheets/en/` with the same file name.
 
 Skills from https://github.com/NethServer/agents, to use when available:
 `conventional-commit` before a commit, `nethserver-pr` for pull requests,
-`nebula-frontend` for the planned `ui/`.
+`nebula-frontend` for `ui/`.
 
 ## Before finishing
 
-There are no automated tests, linters or pull request checks yet. Run what
-applies, from the root of the repository:
+`checks.yml` runs the script tests and the site checks on every pull request. Run
+what applies, from the root of the repository:
 
 ```bash
 # Scripts parse, repository list is valid JSON
 python3 -c 'import ast,glob; [ast.parse(open(f).read(), f) for f in glob.glob("scripts/*.py")]'
 python3 -m json.tool scripts/sbom-repositories.json > /dev/null
+
+# Script tests
+python3 -m unittest discover -s scripts/tests
+
+# Site: lint, tests, type-check and build
+(cd ui && npm run lint && npm test && npm run build)
 
 # Placeholders still open in the sheets
 grep -rn '\[[^]]*\]' sheets/
