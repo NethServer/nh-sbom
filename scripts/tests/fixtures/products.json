@@ -1,0 +1,21 @@
+{
+    "groups": {
+        "alpha project": "Alpha Server",
+        "beta project": "Beta Wall"
+    },
+    "repositories": {
+        "example-org/tracker": "Alpha Server",
+        "example-org/alpha-mail": "Gamma Mail"
+    },
+    "issue_repositories": [
+        "example-org/tracker",
+        "example-org/beta-wall"
+    ],
+    "advisories": {
+        "GHSA-aaaa-aaaa-0001": "Beta Wall",
+        "GHSA-aaaa-aaaa-0002": {
+            "alpha-core": "Alpha Server",
+            "beta-controller": "Beta Wall"
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "alpha project": [
+        "https://github.com/example-org/alpha-core",
+        "https://github.com/Example-Org/Alpha-Core",
+        "https://github.com/example-org/alpha-mail"
+    ],
+    "beta project": [
+        "https://github.com/example-org/beta-wall"
+    ]
+}

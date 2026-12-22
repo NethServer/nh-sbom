@@ -1,0 +1,183 @@
+{
+  "app": {
+    "name": "Sicurezza Nethesis",
+    "main_menu": "Menu principale",
+    "menu": "Menu",
+    "open_menu": "Apri menu",
+    "close": "Chiudi",
+    "skip_to_content": "Vai al contenuto",
+    "switch_to_dark": "Passa al tema scuro",
+    "switch_to_light": "Passa al tema chiaro",
+    "language": "Lingua"
+  },
+  "vulnerabilities": {
+    "title": "Vulnerabilità",
+    "description": "Elenco delle vulnerabilità note che abbiamo controllato, con prodotti interessati, gravità e stato.",
+    "updated_on": "Aggiornato il {date}",
+    "outdated_title": "Dati non aggiornati",
+    "outdated_description": "L'ultimo aggiornamento è del {date}, più di {days} giorni fa. Vulnerabilità e cambi di stato più recenti potrebbero mancare.",
+    "cannot_retrieve": "Impossibile recuperare le vulnerabilità",
+    "cannot_retrieve_description": "Controlla la connessione e ricarica la pagina.",
+    "none_yet": "Ancora nessuna vulnerabilità",
+    "none_yet_description": "Le vulnerabilità appaiono qui dopo il nostro controllo.",
+    "none_found": "Nessuna vulnerabilità trovata",
+    "none_found_description": "Prova a modificare i filtri di ricerca.",
+    "filter": "Filtra vulnerabilità",
+    "reset_filters": "Reimposta filtri",
+    "loading": "Caricamento…",
+    "id": "ID",
+    "vulnerability_title": "Titolo",
+    "product": "Prodotto",
+    "products": "Prodotti",
+    "severity": "Gravità",
+    "status": "Stato",
+    "date": "Data",
+    "actions": "Azioni",
+    "details": "Dettagli",
+    "details_of": "Dettagli {id}",
+    "open_first": "Prima i casi aperti",
+    "status_meaning": "Significato degli stati"
+  },
+  "status": {
+    "affected": "Interessato",
+    "under_analysis": "In analisi",
+    "fixed": "Corretto",
+    "not_affected": "Non interessato"
+  },
+  "status_help": {
+    "affected": "Il prodotto è interessato e non c'è ancora una versione corretta.",
+    "under_analysis": "Stiamo controllando se il prodotto è interessato.",
+    "fixed": "È disponibile una versione corretta: installala.",
+    "not_affected": "Abbiamo controllato il prodotto: la vulnerabilità non è sfruttabile."
+  },
+  "severity": {
+    "critical": "Critica",
+    "high": "Alta",
+    "medium": "Media",
+    "low": "Bassa",
+    "not_set": "Non indicata"
+  },
+  "table": {
+    "clear_selection": "Azzera selezione",
+    "clear_search": "Azzera ricerca",
+    "sort": "Ordina",
+    "sort_by": "Ordina per",
+    "sort_direction": "Direzione",
+    "ascending": "Crescente",
+    "descending": "Decrescente",
+    "previous_page": "Vai alla pagina precedente",
+    "next_page": "Vai alla pagina successiva",
+    "pagination": "Paginazione",
+    "of": "di",
+    "show": "Mostra"
+  },
+  "drawer": {
+    "cvss": "CVSS {score}",
+    "other_ids": "Altri ID",
+    "applies_to": "Vale per",
+    "component": "Componente",
+    "affected_versions": "Versioni interessate",
+    "fixed_versions": "Versioni corrette",
+    "reason": "Motivo",
+    "reason_in_advisory": "Descritto nell'avviso su GitHub.",
+    "reason_missing": "Non ancora disponibile.",
+    "what_to_do": "Cosa fare",
+    "update_to": "Aggiorna {component} alla versione {version} o successiva.",
+    "install_fixed": "Installa la versione corretta di {product}.",
+    "wait_for_analysis": "L'analisi non è completa. Questa pagina dirà cosa fare, se serve.",
+    "wait_for_fix": "Non c'è ancora una versione corretta. Questa pagina dirà quando sarà disponibile.",
+    "nothing_to_do": "Non devi fare nulla.",
+    "links": "Link",
+    "open_advisory": "Apri avviso {id} su GitHub",
+    "open_issue": "Apri issue su GitHub",
+    "open_upstream": "Apri avviso originale su GitHub",
+    "upstream": "Avviso originale: {url}"
+  },
+  "documents": {
+    "title": "Documenti di sicurezza",
+    "description": "Schede di sicurezza dei prodotti Nethesis e politica di gestione delle vulnerabilità. La versione italiana è quella ufficiale, la versione inglese è una traduzione.",
+    "drafts": "Bozze",
+    "drafts_description": "Questi documenti sono bozze: non sono ancora approvati e possono cambiare.",
+    "sheets": "Schede di sicurezza",
+    "version": "Versione",
+    "italian": "Italiano (ufficiale)",
+    "english": "Inglese (traduzione)",
+    "available": "Disponibile",
+    "not_available": "Non ancora disponibile",
+    "to_be_defined": "Da definire",
+    "download_pdf": "Scarica PDF",
+    "policy": "Politica di gestione delle vulnerabilità",
+    "policy_description": "Come riceviamo, controlliamo, correggiamo e pubblichiamo le vulnerabilità.",
+    "policy_not_available": "Questo documento non è ancora disponibile. Fino ad allora vale la politica descritta nel manuale per sviluppatori, solo in inglese.",
+    "open_handbook": "Apri manuale per sviluppatori"
+  },
+  "document": {
+    "nethserver8": {
+      "name": "NethServer 8",
+      "scope": "Core e applicazioni"
+    },
+    "nethsecurity": {
+      "name": "NethSecurity",
+      "scope": "Firewall e controller"
+    },
+    "nethvoice": {
+      "name": "NethVoice",
+      "scope": "NethVoice, NethVoice CTI, NethLink e proxy"
+    },
+    "webtop": {
+      "name": "WebTop",
+      "scope": "Groupware"
+    },
+    "cloud-services": {
+      "name": "Servizi cloud",
+      "scope": "Servizi ospitati da Nethesis, con My Nethesis e hotspot"
+    },
+    "vulnerability-policy": {
+      "name": "Politica di gestione delle vulnerabilità",
+      "scope": ""
+    }
+  },
+  "sheet": {
+    "breadcrumb": "Percorso di navigazione",
+    "unknown": "Documento sconosciuto",
+    "unknown_description": "Questo documento non esiste.",
+    "go_to_documents": "Vai a @:{'documents.title'}",
+    "select_language": "Seleziona una lingua",
+    "not_available": "Documento non ancora disponibile",
+    "not_available_description": "Il documento su {name} non è pronto. Verrà pubblicato qui.",
+    "no_english": "Traduzione inglese non ancora disponibile",
+    "no_english_description": "Puoi leggere la versione ufficiale, in italiano.",
+    "no_italian": "Versione italiana non ancora disponibile",
+    "no_italian_description": "Puoi leggere la versione inglese.",
+    "show_italian": "Mostra versione italiana",
+    "show_english": "Mostra versione inglese",
+    "draft": "Bozza",
+    "draft_description": "Questo documento è una bozza: non è ancora approvato e può cambiare. La versione italiana è quella ufficiale."
+  },
+  "report": {
+    "title": "Segnala una vulnerabilità",
+    "description": "Come comunicarci una vulnerabilità o un incidente di sicurezza in un prodotto Nethesis.",
+    "keep_private": "Mantieni riservati i dettagli",
+    "keep_private_description": "Non segnalare vulnerabilità nelle issue pubbliche di GitHub o nei forum.",
+    "email": "Email",
+    "email_description": "Per tutti. Il team di sviluppo legge questo indirizzo.",
+    "github": "Segnalazione privata su GitHub",
+    "github_description": "Per chi ha un account GitHub. Solo tu e il nostro team potete vedere la segnalazione finché non viene pubblicata.",
+    "open_github_dev": "Apri GitHub per NethServer 8 e NethVoice",
+    "open_github_nethsecurity": "Apri GitHub per NethSecurity",
+    "tickets": "Sistema di ticket",
+    "tickets_description": "Per i partner. Il team di supporto legge i ticket e inoltra quelli di sicurezza al team di sviluppo.",
+    "office_hours": "Orario d'ufficio",
+    "office_hours_description": "Le segnalazioni vengono lette in orario d'ufficio.",
+    "what_to_include": "Cosa includere",
+    "include_product": "Il prodotto e la sua versione",
+    "include_problem": "Qual è il problema e cosa permette di fare",
+    "include_steps": "I passaggi per riprodurlo, se li conosci",
+    "include_contact": "Come possiamo contattarti",
+    "what_happens_next": "Cosa succede dopo",
+    "next_evaluate": "Valutiamo la segnalazione e ti contattiamo per discuterne.",
+    "next_fix": "Se il problema è confermato, prepariamo una correzione e la rilasciamo.",
+    "next_update": "Invitiamo tutti ad aggiornare.",
+    "next_publish": "Pubblichiamo i dettagli più tardi, per lasciare il tempo di aggiornare. L'avviso riporta il tuo nome, a meno che tu non chieda il contrario."
+  }
+}

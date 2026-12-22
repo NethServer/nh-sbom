@@ -1,0 +1,9 @@
+{
+    "number": 7,
+    "html_url": "https://github.com/example-org/tracker/issues/7",
+    "title": "CVE-2026-00001: example-kernel",
+    "state": "open",
+    "created_at": "2026-02-01T10:00:00Z",
+    "labels": [{"name": "upstream-cve"}],
+    "body": "// Fill in every line\r\n- Upstream link: https://example.org/advisories/1\r\n- Upstream severity: High (CVSS 7.8)\r\n- Checked on: 2026-02-03\r\n\r\n// One row for each product\r\n| Product and version | Status | Reason |\r\n|---|---|---|\r\n| Alpha Server on Example Linux 9 | Not affected | The `usb` module is **not** loaded |\r\n| Beta Wall 1.2 | Affected | Reachable from the LAN |\r\n\r\n**What users should do**\r\n\r\n// Say what to install\r\nDisconnect USB disks.\r\nWait for the next image.\r\n\r\n**Notes**\r\n\r\nNot for the report."
+}
