@@ -1,0 +1,62 @@
+/*
+  Copyright (C) 2026 Nethesis S.r.l.
+  SPDX-License-Identifier: GPL-3.0-or-later
+*/
+
+@import '@fortawesome/fontawesome-svg-core/styles.css' layer(fontawesome);
+@import 'tailwindcss';
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@nethesis/vue-components/theme.css';
+@source '../../node_modules/@nethesis/vue-components';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* primary palette: My Nethesis */
+@theme {
+  --color-primary-50: var(--color-sky-50);
+  --color-primary-100: var(--color-sky-100);
+  --color-primary-200: var(--color-sky-200);
+  --color-primary-300: var(--color-sky-300);
+  --color-primary-400: var(--color-sky-400);
+  --color-primary-500: var(--color-sky-500);
+  --color-primary-600: var(--color-sky-600);
+  --color-primary-700: var(--color-sky-700);
+  --color-primary-800: var(--color-sky-800);
+  --color-primary-900: var(--color-sky-900);
+  --color-primary-950: var(--color-sky-950);
+}
+
+/* semantic colors of the Nebula Design System */
+@utility text-primary-neutral {
+  @apply text-gray-900 dark:text-gray-50;
+}
+@utility text-secondary-neutral {
+  @apply text-gray-700 dark:text-gray-200;
+}
+@utility text-tertiary-neutral {
+  @apply text-gray-600 dark:text-gray-400;
+}
+@utility surface-page {
+  @apply bg-gray-50 dark:bg-gray-900;
+}
+@utility surface-card {
+  @apply bg-white dark:bg-gray-950;
+}
+@utility border-layout {
+  @apply border-gray-200 dark:border-gray-700;
+}
+@utility focus-ring {
+  @apply focus:outline-hidden focus-visible:ring-2 focus-visible:ring-primary-500 dark:focus-visible:ring-primary-300;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+
+  body {
+    @apply surface-page font-[Poppins] text-primary-neutral;
+  }
+}

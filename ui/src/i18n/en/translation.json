@@ -1,0 +1,183 @@
+{
+  "app": {
+    "name": "Nethesis security",
+    "main_menu": "Main menu",
+    "menu": "Menu",
+    "open_menu": "Open menu",
+    "close": "Close",
+    "skip_to_content": "Skip to content",
+    "switch_to_dark": "Switch to dark theme",
+    "switch_to_light": "Switch to light theme",
+    "language": "Language"
+  },
+  "vulnerabilities": {
+    "title": "Vulnerabilities",
+    "description": "List of the known vulnerabilities that we checked, including affected products, severity and status.",
+    "updated_on": "Updated on {date}",
+    "outdated_title": "Data not up to date",
+    "outdated_description": "The last update was on {date}, more than {days} days ago. Newer vulnerabilities and changes of status may be missing.",
+    "cannot_retrieve": "Cannot retrieve vulnerabilities",
+    "cannot_retrieve_description": "Check your connection and reload the page.",
+    "none_yet": "No vulnerabilities yet",
+    "none_yet_description": "Vulnerabilities appear here after we check them.",
+    "none_found": "No vulnerabilities found",
+    "none_found_description": "Try changing your search filters.",
+    "filter": "Filter vulnerabilities",
+    "reset_filters": "Reset filters",
+    "loading": "Loading…",
+    "id": "ID",
+    "vulnerability_title": "Title",
+    "product": "Product",
+    "products": "Products",
+    "severity": "Severity",
+    "status": "Status",
+    "date": "Date",
+    "actions": "Actions",
+    "details": "Details",
+    "details_of": "Details {id}",
+    "open_first": "Open cases first",
+    "status_meaning": "Meaning of the statuses"
+  },
+  "status": {
+    "affected": "Affected",
+    "under_analysis": "Under analysis",
+    "fixed": "Fixed",
+    "not_affected": "Not affected"
+  },
+  "status_help": {
+    "affected": "The product is affected and there is no fixed version yet.",
+    "under_analysis": "We are checking whether the product is affected.",
+    "fixed": "A fixed version is available: install it.",
+    "not_affected": "We checked the product: the vulnerability cannot be exploited in it."
+  },
+  "severity": {
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "not_set": "Not set"
+  },
+  "table": {
+    "clear_selection": "Clear selection",
+    "clear_search": "Clear search",
+    "sort": "Sort",
+    "sort_by": "Sort by",
+    "sort_direction": "Sort direction",
+    "ascending": "Ascending",
+    "descending": "Descending",
+    "previous_page": "Go to previous page",
+    "next_page": "Go to next page",
+    "pagination": "Pagination",
+    "of": "of",
+    "show": "Show"
+  },
+  "drawer": {
+    "cvss": "CVSS {score}",
+    "other_ids": "Other IDs",
+    "applies_to": "Applies to",
+    "component": "Component",
+    "affected_versions": "Affected versions",
+    "fixed_versions": "Fixed versions",
+    "reason": "Reason",
+    "reason_in_advisory": "Described in the advisory on GitHub.",
+    "reason_missing": "Not available yet.",
+    "what_to_do": "What to do",
+    "update_to": "Update {component} to version {version} or later.",
+    "install_fixed": "Install the fixed version of {product}.",
+    "wait_for_analysis": "The analysis is not complete. This page will say what to do, if anything is needed.",
+    "wait_for_fix": "There is no fixed version yet. This page will say when it is available.",
+    "nothing_to_do": "You do not need to do anything.",
+    "links": "Links",
+    "open_advisory": "Open advisory {id} on GitHub",
+    "open_issue": "Open issue on GitHub",
+    "open_upstream": "Open original notice on GitHub",
+    "upstream": "Original notice: {url}"
+  },
+  "documents": {
+    "title": "Security documents",
+    "description": "Security sheets of the Nethesis products and vulnerability policy. The Italian version is the official one, the English version is a translation.",
+    "drafts": "Drafts",
+    "drafts_description": "These documents are drafts: they have not been approved yet and can change.",
+    "sheets": "Security sheets",
+    "version": "Version",
+    "italian": "Italian (official)",
+    "english": "English (translation)",
+    "available": "Available",
+    "not_available": "Not available yet",
+    "to_be_defined": "To be defined",
+    "download_pdf": "Download PDF",
+    "policy": "Vulnerability policy",
+    "policy_description": "How we receive, check, fix and publish vulnerabilities.",
+    "policy_not_available": "This document is not available yet. Until then, the policy in use is the one in the developer handbook, in English only.",
+    "open_handbook": "Open developer handbook"
+  },
+  "document": {
+    "nethserver8": {
+      "name": "NethServer 8",
+      "scope": "Core and applications"
+    },
+    "nethsecurity": {
+      "name": "NethSecurity",
+      "scope": "Firewall and controller"
+    },
+    "nethvoice": {
+      "name": "NethVoice",
+      "scope": "NethVoice, NethVoice CTI, NethLink and proxy"
+    },
+    "webtop": {
+      "name": "WebTop",
+      "scope": "Groupware"
+    },
+    "cloud-services": {
+      "name": "Cloud services",
+      "scope": "Services hosted by Nethesis, with My Nethesis and hotspot"
+    },
+    "vulnerability-policy": {
+      "name": "Vulnerability policy",
+      "scope": ""
+    }
+  },
+  "sheet": {
+    "breadcrumb": "Breadcrumb",
+    "unknown": "Unknown document",
+    "unknown_description": "This document does not exist.",
+    "go_to_documents": "Go to @:{'documents.title'}",
+    "select_language": "Select a language",
+    "not_available": "Document not available yet",
+    "not_available_description": "The document about {name} is not ready. It will be published here.",
+    "no_english": "English translation not available yet",
+    "no_english_description": "You can read the official version, in Italian.",
+    "no_italian": "Italian version not available yet",
+    "no_italian_description": "You can read the English version.",
+    "show_italian": "Show Italian version",
+    "show_english": "Show English version",
+    "draft": "Draft",
+    "draft_description": "This document is a draft: it has not been approved yet and can change. The Italian version is the official one."
+  },
+  "report": {
+    "title": "Report a vulnerability",
+    "description": "How to tell us about a vulnerability or a security incident in a Nethesis product.",
+    "keep_private": "Keep the details private",
+    "keep_private_description": "Do not report vulnerabilities in public GitHub issues or in the forums.",
+    "email": "Email",
+    "email_description": "For everyone. The development team reads this address.",
+    "github": "GitHub private report",
+    "github_description": "For people with a GitHub account. Only you and our team can see the report until it is published.",
+    "open_github_dev": "Open GitHub for NethServer 8 and NethVoice",
+    "open_github_nethsecurity": "Open GitHub for NethSecurity",
+    "tickets": "Ticket system",
+    "tickets_description": "For partners. The support team reads the tickets and forwards the security ones to the development team.",
+    "office_hours": "Office hours",
+    "office_hours_description": "Reports are read during office hours.",
+    "what_to_include": "What to include",
+    "include_product": "The product and its version",
+    "include_problem": "What the problem is and what it allows",
+    "include_steps": "The steps to reproduce it, if you know them",
+    "include_contact": "How we can contact you",
+    "what_happens_next": "What happens next",
+    "next_evaluate": "We evaluate the report and contact you to discuss it.",
+    "next_fix": "If the problem is confirmed, we prepare a fix and release it.",
+    "next_update": "We invite everyone to update.",
+    "next_publish": "We publish the details later, so that there is time to update. The advisory credits you, unless you ask otherwise."
+  }
+}
